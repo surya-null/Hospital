@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mario-like Game - Surya Cares Hospital</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .game-container {
+            padding: 120px 0 80px;
+            background-color: #f0f0f0;
+            text-align: center;
+        }
+
+        #gameCanvas {
+            border: 2px solid #6f42c1;
+            background-color: #87ceeb;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .game-controls {
+            margin-top: 20px;
+        }
+
+        .game-controls button {
+            background-color: #d63384;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 0 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .game-controls button:hover {
+            background-color: #c2185b;
+        }
+
+        .game-instructions {
+            margin-bottom: 20px;
+            color: #6f42c1;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Surya Cares</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#doctors">Doctors</a></li>
+                    <li><a href="complaints.html">Complaints</a></li>
+                    <li><a href="game.html">Game</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="game-container">
+        <div class="container">
+            <h2>Mario-like Game</h2>
+            <p class="game-instructions">Use arrow keys to move and jump. Avoid obstacles and collect coins!</p>
+            <canvas id="gameCanvas" width="800" height="400"></canvas>
+            <div class="game-controls">
+                <button id="startBtn">Start Game</button>
+                <button id="resetBtn">Reset Game</button>
+            </div>
+            <p id="score">Score: 0</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Surya Cares Hospital. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="game.js"></script>
+</body>
+</html>
